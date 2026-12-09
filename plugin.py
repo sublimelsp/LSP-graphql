@@ -27,5 +27,5 @@ class LspGraphqlPlugin(LspPlugin):
             cls.plugin_storage_path,
             ResourcePath('Packages', package_name, 'language-server'),
             Path('start-server.js'),
-            node_version_requirement='>=14',
+            node_version_requirement='^22.18.0 || >=24.11.0',
         )
