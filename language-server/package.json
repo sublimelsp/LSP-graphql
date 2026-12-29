@@ -5,7 +5,7 @@
   "repository": "http://github.com/graphql/graphiql",
   "version": "1.0.0",
   "dependencies": {
-    "graphql": "17.1.0",
+    "graphql": "17.2.0",
     "graphql-language-service-cli": "5.0.0",
     "graphql-language-service-server": "4.1.0"
   }
